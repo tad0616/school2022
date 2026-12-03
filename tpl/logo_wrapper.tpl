@@ -8,9 +8,9 @@
         <div id="logo-display" class="container-fluid <{if $logo_align|default:false}>d-flex <{$logo_align|default:''}><{/if}>">
             <div class="row g-0">
 
-            <{if $logo_cols|strpos:":"}>
+            <{if $logo_cols|strstr:":"}>
                 <{assign var="logo_col" value=':'|explode:$logo_cols}>
-            <{elseif $logo_cols|strpos:"-"}>
+            <{elseif $logo_cols|strstr:"-"}>
                 <{assign var="logo_col" value='-'|explode:$logo_cols}>
             <{else}>
                 <{assign var="logo_col" value=[12,0]}>
@@ -22,7 +22,7 @@
                     </h1>
                     <div class="mt-1 opacity-75"><{$xoops_slogan|default:''}></div>
                 <{elseif $logo_position=="page"}>
-                    <{if $logo_auto==1 and $smarty.server.REQUEST_URI|strpos:$mytarget!==false and $mylogofile|file_exists}>
+                    <{if $logo_auto==1 and $smarty.server.REQUEST_URI|strstr:$mytarget!==false and $mylogofile|file_exists}>
                         <a href="<{$xoops_url}><{$smarty.server.DOCUMENT_URI}>?<{$logo_var|default:''}>=<{$smarty.get.$logo_var}>">
                             <img id="website_logo" src="<{$xoops_url}><{$logo_path|default:''}><{$smarty.get.$logo_var}>.<{$logo_ext|default:''}>" style="<{if $logo_full!='1'}>max-<{/if}>>width: 100%;position: relative; z-index:10;" alt="<{$xoops_sitename|default:''}>" title="點擊可回首頁" class="img-fluid">
                         </a>

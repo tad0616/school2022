@@ -14,7 +14,7 @@
   <{assign var="link" value="|"|explode:$line}>
 
   <li class="head-menu-item-<{$i|default:''}>">
-    <a href="<{$link.1}>" <{if $link.4}>target="<{$link.4|trim}>"<{/if}> <{if $current_url|strpos:$link.1}>class="active"<{/if}>><{$link.0}></a>
+    <a href="<{$link.1}>" <{if $link.4}>target="<{$link.4|trim}>"<{/if}> <{if $link.1 && $current_url|strstr:$link.1}>class="active"<{/if}>><{$link.0}></a>
   </li>
 <{/foreach}>
 </ul>
