@@ -1,10 +1,10 @@
 <{if !$xoops_isuser}>
     <form action="<{$xoops_url}>/user.php" method="post" role="form">
         <div class="input-group input-group-sm">
-            <span class="input-group-text"><{$smarty.const.TF_USER_S_ID}></span>
-            <input type="text" name="uname"  id="uname" placeholder="<{$smarty.const.TF_USER_ID}>"  class="form-control" aria-label="<{$smarty.const.TF_USER_ID}>">
-            <span class="input-group-text"><{$smarty.const.TF_USER_S_PASS}></span>
-            <input type="password" name="pass" id="pass" placeholder="<{$smarty.const.TF_USER_PASS}>" class="form-control" aria-label="<{$smarty.const.TF_USER_PASS}>">
+            <label for="uname" class="input-group-text"><{$smarty.const.TF_USER_S_ID}></label>
+            <input type="text" name="uname" id="uname" placeholder="<{$smarty.const.TF_USER_ID}>" title="<{$smarty.const.TF_USER_ID}>" class="form-control" aria-label="<{$smarty.const.TF_USER_ID}>">
+            <label for="pass" class="input-group-text"><{$smarty.const.TF_USER_S_PASS}></label>
+            <input type="password" name="pass" id="pass" placeholder="<{$smarty.const.TF_USER_PASS}>" title="<{$smarty.const.TF_USER_PASS}>" class="form-control" aria-label="<{$smarty.const.TF_USER_PASS}>">
             <input type="hidden" name="xoops_redirect" value="<{$xoops_requesturi|default:''}>">
             <input type="hidden" name="rememberme" value="On">
             <input type="hidden" name="op" value="login">
