@@ -1,5 +1,5 @@
-<button id="back-to-top" aria-label="回頂端" tabindex="0" role="button">
-  <span class="sr-only">回頂端</span>
+<button type="button" id="back-to-top" aria-label="回頂端" aria-hidden="true" tabindex="-1">
+  <span class="visually-hidden">回頂端</span>
   <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
 </button>
 <style>
@@ -45,44 +45,37 @@
     outline-offset: 2px;
     background: #000000;
   }
-
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border-width: 0;
-  }
 </style>
 <script>
-  const btn = document.getElementById('back-to-top');
-  const nav = document.getElementById('main-nav');
-  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  (function () {
+    const btn = document.getElementById('back-to-top');
+    if (!btn) return;
+    const nav = document.getElementById('main-nav');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  new IntersectionObserver(([entry]) => {
-    btn.classList.toggle('visible', !entry.isIntersecting);
-    if (!entry.isIntersecting) {
-      btn.setAttribute('aria-hidden', 'false');
+    function setVisible(show) {
+      btn.classList.toggle('visible', show);
+      btn.setAttribute('aria-hidden', show ? 'false' : 'true');
+      btn.setAttribute('tabindex', show ? '0' : '-1');
+    }
+
+    if (nav && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => {
+        setVisible(!entry.isIntersecting);
+      }).observe(nav);
     } else {
-      btn.setAttribute('aria-hidden', 'true');
+      window.addEventListener('scroll', () => {
+        setVisible(window.scrollY > 300);
+      }, { passive: true });
     }
-  }).observe(nav);
 
-  btn.addEventListener('click', () => {
-    nav.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
-    nav.focus();
-  });
-
-  // 添加鍵盤支援
-  btn.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' || event.key === ' ') {
-      event.preventDefault();
-      nav.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
-      nav.focus();
-    }
-  });
+    btn.addEventListener('click', () => {
+      if (nav) {
+        nav.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
+        nav.focus();
+      } else {
+        window.scrollTo({ top: 0, behavior: reducedMotion ? 'auto' : 'smooth' });
+      }
+    });
+  })();
 </script>

@@ -1,7 +1,8 @@
 <form role="search" action="<{$xoops_url}>/search.php" method="get">
     <div class="input-group input-group-sm">
-        <input class="form-control" type="text" name="query" title="search" placeholder="<{$smarty.const.THEME_SEARCH_TEXT}>" aria-label="<{$smarty.const.THEME_SEARCH_TEXT}>">
+        <label for="theme-search-query" class="visually-hidden"><{$smarty.const.THEME_SEARCH_TEXT}></label>
+        <input class="form-control" type="text" id="theme-search-query" name="query" title="<{$smarty.const.THEME_SEARCH_TEXT}>" placeholder="<{$smarty.const.THEME_SEARCH_TEXT}>" aria-label="<{$smarty.const.THEME_SEARCH_TEXT}>">
         <input type="hidden" name="action" value="results">
-        <button class="btn btn-secondary" type="submit"><i class="fa fa-magnifying-glass" aria-hidden="true"></i><span class="sr-only visually-hidden">search</span></button>
+        <button class="btn btn-secondary" type="submit" aria-label="<{$smarty.const.THEME_SEARCH_TEXT}>"><i class="fa fa-magnifying-glass" aria-hidden="true"></i><span class="visually-hidden"><{$smarty.const.THEME_SEARCH_TEXT}></span></button>
     </div>
 </form>

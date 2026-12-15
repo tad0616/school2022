@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="<{$xoops_langcode|default:'zh-Hant-TW'|escape:'html'}>">
     <head>
         <{assign var="bootstrap" value=$smarty.session.bootstrap|default:$session.bootstrap}>
         <!--目前$_SESSION['bootstrap']="<{$bootstrap|default:''}>"; -->
@@ -55,7 +55,9 @@
         <{* <a class="visually-hidden-focusable" href="#xoops_contents">跳至主內容區</a> *}>
         <a class="visually-hidden-focusable" href="#xoops_theme_center_zone">跳至主內容區</a>
 
-        <h1 class="sr-only visually-hidden"><{$xoops_sitename|default:'學校網站'}></h1>
+        <{if !($logo_text|default:''=='1' && $logo_position|default:''!='slide' && $logo_cols|default:''!='' && $logo_enable|default:'1'=='1')}>
+        <h1 class="visually-hidden"><{$xoops_sitename|default:'學校網站'|escape:'html'}></h1>
+        <{/if}>
         <!-- 導覽列區域 -->
         <{if $navbar_pos=='fixed-top'}>
             <nav>
@@ -117,7 +119,7 @@
                     <{include file="$xoops_rootpath/themes/school2022/tpl/content_wrapper.tpl"}>
                 </main>
             </div>
-            <h2 class="sr-only visually-hidden">頁尾區域</h2>
+            <h2 class="visually-hidden">頁尾區域</h2>
             <footer>
                 <{* 頁尾區域 *}>
                 <{include file="$xoops_rootpath/themes/school2022/tpl/footer_wrapper.tpl"}>

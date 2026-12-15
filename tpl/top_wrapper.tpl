@@ -26,7 +26,7 @@
 
 <{assign var="item_enable" value=$top_enable|default:'1'}>
 <{if $navbar_pos=="not-use" && ('navbar'|in_array:$item_right || 'navbar'|in_array:$item_center || 'navbar'|in_array:$item_left)}>
-    <a accesskey="U" href="#top-display" id="xoops_theme_nav_key" class="sr-only-focusable" aria-label="跳到上方導覽工具列">:::</a>
+    <a accesskey="U" href="#top-display" id="xoops_theme_nav_key" class="visually-hidden-focusable" aria-label="跳到上方導覽工具列">:::</a>
     <{include file="$xoops_rootpath/themes/school2022/tpl/custom_wrapper.tpl" item="top" hide_accesskey=true}>
 <{else}>
     <{include file="$xoops_rootpath/themes/school2022/tpl/custom_wrapper.tpl" item="top"}>

@@ -99,11 +99,11 @@
         $("input[name='uname']").addClass("form-control");
         $("input[name='pass']").addClass("form-control");
 
-        <{if $bootstrap=='5'}>
-            $('[data-bs-toggle="tooltip"]').tooltip();
-        <{else}>
-            $('[data-toggle="tooltip"]').tooltip();
-        <{/if}>
+        if (typeof bootstrap !== 'undefined' && bootstrap.Tooltip) {
+            document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(function (el) {
+                new bootstrap.Tooltip(el);
+            });
+        }
 
         <{if $navbar_pos=='fixed-top'}>
             <{if $top_height!="" && (($top_left|is_array && "navbar"|in_array:$top_left) || ($top_center|is_array && "navbar"|in_array:$top_center) || ($top_right|is_array && "navbar"|in_array:$top_right))}>
@@ -129,7 +129,7 @@
             <{/if}>
 
             if($( window ).width() > 768){
-                $("#<{$pin_zone|default:''}>-wrapper").sticky({topSpacing:0 , zIndex: <{$zIndex|default:''}>, getWidthFrom:'#<{$pin_zone|default:''}>-wrapper'});
+                $("#<{$pin_zone|default:''}>-wrapper").sticky({topSpacing:0 , zIndex: <{$zIndex|default:5001}>, getWidthFrom:'#<{$pin_zone|default:''}>-wrapper'});
             }else{
                 $("#<{$pin_zone|default:''}>-wrapper").unstick();
             }
@@ -141,7 +141,7 @@
         $(window).resize(function() {
             if($(window).width() > 768){
                 // 避免在手機狀態下無法上下選擇選項
-                $("#<{$pin_zone|default:''}>-wrapper").sticky({topSpacing:0 , zIndex: <{$zIndex|default:''}>, getWidthFrom:'#<{$pin_zone|default:''}>-wrapper'});
+                $("#<{$pin_zone|default:''}>-wrapper").sticky({topSpacing:0 , zIndex: <{$zIndex|default:5001}>, getWidthFrom:'#<{$pin_zone|default:''}>-wrapper'});
             }else{
                 $("#<{$pin_zone|default:''}>-wrapper").unstick();
             }

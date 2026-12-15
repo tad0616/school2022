@@ -14,7 +14,8 @@
   <{assign var="link" value="|"|explode:$line}>
 
   <li class="head-menu-item-<{$i|default:''}>">
-    <a href="<{$link.1}>" <{if $link.4}>target="<{$link.4|trim}>"<{/if}> <{if $current_url|strpos:$link.1}>class="active"<{/if}>><{$link.0}></a>
+    <{assign var="link_target" value=$link.4|default:''|trim}>
+    <a href="<{$link.1|escape:'html'}>"<{if $link_target}> target="<{$link_target|escape:'html'}>" rel="noopener noreferrer"<{/if}><{if $current_url|strpos:$link.1}> class="active" aria-current="page"<{/if}>><{$link.0|escape:'html'}><{if $link_target=='_blank'}><span class="visually-hidden">（另開新視窗）</span><{/if}></a>
   </li>
 <{/foreach}>
 </ul>

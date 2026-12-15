@@ -18,12 +18,12 @@ td.even textarea {
 #mainmenu a:hover {
   background-position: 0;
   background-repeat: no-repeat;
-  color: rgb(255, 0, 51);
+  color: #a40019;
 }
 
 #mainmenu a.menuTop {
   padding-left: 0.5rem;
-  color: rgb(255, 51, 0);
+  color: #9e1c00;
   background-image: none;
 }
 
@@ -38,7 +38,7 @@ td.even textarea {
 
 #mainmenu a.menuSub:hover {
   background-position: 1.125rem;
-  color: rgb(255, 0, 51);
+  color: #a40019;
 }
 
 /* ===== 使用者選單 ===== */
@@ -138,7 +138,8 @@ div.comText {
   text-wrap: normal;
   table-layout: fixed;
   word-wrap: break-word;
-  width: 34.0625rem;
+  width: 100%;
+  max-width: 34.0625rem;
   min-height: 15.625rem;
   overflow: hidden;
   line-height: 180%;
@@ -280,5 +281,15 @@ div.jGrowl div.jGrowl-closer {
 
   100% {
     background-color: rgba(37, 99, 235, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skip-target-active,
+  #xoops_theme_center_zone:target,
+  #xoops_theme_left_zone:target,
+  #xoops_theme_right_zone:target,
+  #main-nav-skip:target {
+    animation: none;
   }
 }

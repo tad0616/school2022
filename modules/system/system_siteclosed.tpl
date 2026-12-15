@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="<{$xoops_langcode|default:''}>">
+<html lang="<{$xoops_langcode|default:'zh-Hant-TW'|escape:'html'}>">
     <head>
         <{assign var="bootstrap" value=$smarty.session.bootstrap|default:$session.bootstrap}>
         <!--目前$_SESSION['bootstrap']="<{$bootstrap|default:''}>"; -->
@@ -49,9 +49,13 @@
     </head>
 
     <body <{$prism_setup|default:''}>>
+        <a class="visually-hidden-focusable" href="#content-wrapper">跳至主內容區</a>
+        <h1 class="visually-hidden"><{$xoops_sitename|default:'學校網站'|escape:'html'}></h1>
         <!-- 導覽列區域 -->
         <{if $navbar_pos=='fixed-top'}>
-            <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            <nav>
+                <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            </nav>
         <{/if}>
 
         <{if $use_page|default:false}>
@@ -62,11 +66,15 @@
         <{include file="$xoops_rootpath/themes/school2022/tpl/top_wrapper.tpl"}>
 
         <{* logo區域 *}>
-        <{include file="$xoops_rootpath/themes/school2022/tpl/logo_wrapper.tpl"}>
+        <header>
+            <{include file="$xoops_rootpath/themes/school2022/tpl/logo_wrapper.tpl"}>
+        </header>
 
         <{* 導覽列區域 *}>
         <{if $navbar_pos=='sticky-top'}>
-            <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            <nav>
+                <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            </nav>
         <{/if}>
 
         <{* 滑動圖區域 *}>
@@ -76,7 +84,9 @@
 
         <{* 導覽列區域 *}>
         <{if $navbar_pos=='default'}>
-            <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            <nav>
+                <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            </nav>
         <{/if}>
 
         <{* 中間內容區 *}>
@@ -84,17 +94,23 @@
 
         <{* 導覽列區域 *}>
         <{if $navbar_pos=='middle-bottom'}>
-            <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            <nav>
+                <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            </nav>
         <{/if}>
 
         <{* 主內容區域 *}>
-        <{include file="$xoops_rootpath/themes/school2022/tpl/close_content_wrapper.tpl"}>
+        <main>
+            <{include file="$xoops_rootpath/themes/school2022/tpl/close_content_wrapper.tpl"}>
+        </main>
 
-        <{* 頁尾區域 *}>
-        <{include file="$xoops_rootpath/themes/school2022/tpl/footer_wrapper.tpl"}>
+        <footer>
+            <{* 頁尾區域 *}>
+            <{include file="$xoops_rootpath/themes/school2022/tpl/footer_wrapper.tpl"}>
 
-        <{* 底部內容區 *}>
-        <{include file="$xoops_rootpath/themes/school2022/tpl/bottom_wrapper.tpl"}>
+            <{* 底部內容區 *}>
+            <{include file="$xoops_rootpath/themes/school2022/tpl/bottom_wrapper.tpl"}>
+        </footer>
 
         <{if $use_page|default:false}>
         </div>
@@ -102,7 +118,9 @@
 
         <{* 導覽列區域 *}>
         <{if $navbar_pos=='fixed-bottom'}>
-            <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            <nav>
+                <{include file="$xoops_rootpath/themes/school2022/tpl/navbar.tpl"}>
+            </nav>
         <{/if}>
 
         <!-- 載入自訂js -->

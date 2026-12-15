@@ -126,30 +126,33 @@ a.si, a.sidark, a.silight {
 }
 
 a.si{
-    background: rgba(255, 255, 255, 0.4);
+  background: rgba(0, 0, 0, 0.72);
+  color: #ffffff;
 }
 
 a.si:hover {
-  background: rgba(0, 0, 0, 0.4);
-  color: rgba(255, 255, 255, 0.4);
+  background: #000000;
+  color: #ffffff;
 }
 
 a.sidark{
-    background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.78);
+  color: #ffffff;
 }
 
 a.sidark:hover {
-    background: rgba(255, 255, 255, 0.4);
-    color: rgba(0, 0, 0, 0.4);
+  background: #ffffff;
+  color: #000000;
 }
 
 a.silight{
-    background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.9);
+  color: #000000;
 }
 
 a.silight:hover {
-  background: rgba(0, 0, 0, 0.4);
-    color: rgba(255, 255, 255, 0.4);
+  background: #000000;
+  color: #ffffff;
 }
 
 ul#head_menu {
