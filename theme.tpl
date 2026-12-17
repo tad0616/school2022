@@ -44,6 +44,7 @@
         <style type="text/css">
             <{include file="$xoops_rootpath/themes/school2022/tpl/theme_css.tpl"}>
             <{include file="$xoops_rootpath/themes/school2022/tpl/wrapper_css.tpl"}>
+            <{include file="$xoops_rootpath/themes/school2022/tpl/hero_css.tpl"}>
         </style>
 
         <!-- 載入bootstrap -->
@@ -84,8 +85,15 @@
             </nav>
         <{/if}>
 
-        <{* 滑動圖區域 *}>
-        <{if $use_slide }>
+        <{* Hero 區域（導覽列與滑動圖片區之間） *}>
+        <{include file="$xoops_rootpath/themes/school2022/tpl/hero_wrapper.tpl"}>
+
+        <{* 滑動圖區域（Hero 使用滑動圖且設定自動隱藏時不輸出，避免重複） *}>
+        <{assign var="hero_hide_slide_zone" value=0}>
+        <{if $hero_enable|default:'0'=='1' && $hero_hide_slide|default:'1'=='1' && $hero_img_source|default:'slide'=='slide'}>
+            <{assign var="hero_hide_slide_zone" value=1}>
+        <{/if}>
+        <{if $use_slide && !$hero_hide_slide_zone}>
             <{include file="$xoops_rootpath/themes/school2022/tpl/slide_wrapper.tpl"}>
         <{/if}>
 
