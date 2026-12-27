@@ -55,6 +55,11 @@ if (file_exists(XOOPS_ROOT_PATH . '/class/xoopsform/renderer/XoopsFormRendererBo
 // menu fallback
 if (is_object($xoopsTpl) && method_exists($xoopsTpl,'getTemplateVars') && empty($xoopsTpl->getTemplateVars('menu_var'))) { $k=$theme_config['menu_var_kind'] ?? 'my_menu'; if (class_exists('XoopsModules\Tadtools\Tools')) { $m=\XoopsModules\Tadtools\Tools::get_theme_menu_items(0,$k,true); if (empty($m)==false) { $xoopsTpl->assign('menu_var',$m); $xoopsTpl->assign('my_menu',$m); } } }
 
+// login menu fallback：preload 未載入時，補上登入選單的 OpenID 連結（舊版 tadtools 沒有 get_login_links()）
+if (is_object($xoopsTpl) && empty($GLOBALS['xoopsUser']) && !class_exists('TadtoolsCorePreload', false) && in_array((string) $xoopsTpl->getTemplateVars('openid_login'), ['1', '2'], true) && method_exists('XoopsModules\Tadtools\Tools', 'get_login_links')) {
+    $xoopsTpl->assign('tlogin', Tools::get_login_links());
+}
+
 // FontAwesome fallback
 if (isset($GLOBALS['xoTheme']) && is_object($GLOBALS['xoTheme']) && method_exists($GLOBALS['xoTheme'],'addStylesheet')) { $GLOBALS['xoTheme']->addStylesheet('modules/tadtools/css/fontawesome6/css/all.min.css'); }
 
