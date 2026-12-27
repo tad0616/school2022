@@ -1,0 +1,53 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "container_width",
+            "text": "_TF_USE_CONTAINER_WIDTH",
+            "desc": "_TF_USE_CONTAINER_WIDTH_DESC",
+            "type": "text",
+            "default": "80%"
+        },
+        {
+            "name": "page_shadow",
+            "text": "_TF_SHADOW",
+            "desc": [
+                "_TF_SHADOW_DESC",
+                "_TF_PAGE_SHADOW_DESC"
+            ],
+            "type": "checkbox",
+            "options": {
+                "t": "_TF_TOP",
+                "b": "_TF_BOTTOM",
+                "l": "_TF_LEFT",
+                "r": "_TF_RIGHT"
+            },
+            "default": []
+        },
+        {
+            "name": "page_img",
+            "text": "_TF_BG_IMG",
+            "desc": "_TF_BG_IMG_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "repeat",
+            "position": "left top",
+            "size": "auto"
+        },
+        {
+            "name": "page_style",
+            "text": "_TF_STYLE",
+            "desc": "_TF_STYLE_DESC",
+            "type": "textarea",
+            "default": "padding: 10px;"
+        },
+        {
+            "name": "font_family",
+            "text": "_TF_FONT_FAMILY",
+            "desc": "_TF_FONT_FAMILY_DESC",
+            "type": "text",
+            "default": ""
+        }
+    ]
+}

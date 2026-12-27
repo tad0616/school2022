@@ -1,0 +1,186 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "top_enable",
+            "text": "_TF_ENABLE",
+            "desc": "_TF_ENABLE_DESC",
+            "type": "yesno",
+            "default": "1"
+        },
+        {
+            "name": "top_display_type",
+            "text": "_TF_DISPLAY_TYPE",
+            "desc": "_TF_DISPLAY_TYPE_DESC",
+            "type": "selectpicker",
+            "options": {
+                "not_full": "_TF_DISPLAY_TYPE_NOT_FULL",
+                "bg_full": "_TF_DISPLAY_TYPE_BG_FULL",
+                "all_full": "_TF_DISPLAY_TYPE_ALL_FULL"
+            },
+            "images": {
+                "not_full": "{XOOPS_URL}/modules/tad_themes/images/dt_not_full.png",
+                "bg_full": "{XOOPS_URL}/modules/tad_themes/images/dt_bg_full.png",
+                "all_full": "{XOOPS_URL}/modules/tad_themes/images/dt_all_full.png"
+            },
+            "default": "bg_full"
+        },
+        {
+            "name": "top_shadow",
+            "text": "_TF_SHADOW",
+            "desc": "_TF_SHADOW_DESC",
+            "type": "checkbox",
+            "options": {
+                "t": "_TF_TOP",
+                "b": "_TF_BOTTOM",
+                "l": "_TF_LEFT",
+                "r": "_TF_RIGHT"
+            },
+            "default": []
+        },
+        {
+            "name": "top_padding",
+            "text": "_TF_PADDING_MARGIN",
+            "desc": "_TF_PADDING_MARGIN_DESC",
+            "type": "padding_margin",
+            "default": "6px 0px",
+            "mt": "0px",
+            "mb": "0px"
+        },
+        {
+            "name": "top_zindex",
+            "text": "_TF_ZINDEX",
+            "desc": "_TF_ZINDEX_DESC",
+            "type": "text",
+            "default": "8"
+        },
+        {
+            "name": "top_border_radius",
+            "text": "_TF_BORDER_RADIUS",
+            "desc": "_TF_BORDER_RADIUS_DESC",
+            "type": "text",
+            "default": "0px"
+        },
+        {
+            "name": "top_content_bgcolor",
+            "text": "_TF_CONTENT_BGCOLOR",
+            "desc": "_TF_CONTENT_BGCOLOR_DESC",
+            "type": "color",
+            "contrast": "top_color",
+            "default": "#80d3d6"
+        },
+        {
+            "name": "top_side_bgcolor",
+            "text": "_TF_SIDE_BGCOLOR",
+            "desc": "_TF_SIDE_BGCOLOR_DESC",
+            "type": "color",
+            "contrast": "top_color",
+            "default": "#80d3d6"
+        },
+        {
+            "name": "top_img",
+            "text": "_TF_BG_IMG",
+            "desc": "_TF_BG_IMG_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "no-repeat",
+            "position": "left top",
+            "size": "contain"
+        },
+        {
+            "name": "top_height",
+            "text": "_TF_HEIGHT",
+            "desc": "_TF_HEIGHT_DESC",
+            "type": "text",
+            "default": "50px"
+        },
+        {
+            "name": "top_color",
+            "text": "_TF_COLOR",
+            "desc": "_TF_COLOR_DESC",
+            "type": "color",
+            "contrast": "",
+            "default": ""
+        },
+        {
+            "name": "top_style",
+            "text": "_TF_STYLE",
+            "desc": "_TF_STYLE_DESC",
+            "type": "textarea",
+            "default": "font-size: 0.95rem;"
+        },
+        {
+            "name": "top_cols",
+            "text": "_TF_3COLS",
+            "desc": "_TF_3COLS_DESC",
+            "type": "text",
+            "default": "4-0-8"
+        },
+        {
+            "name": "top_left",
+            "text": [
+                "_TF_TOP_LEFT",
+                "_TF_CONTENT"
+            ],
+            "desc": [
+                "_TF_TOP_LEFT",
+                "_TF_CONTENT_DESC"
+            ],
+            "type": "custom_zone",
+            "default": [
+                "fa-icon",
+                "search"
+            ],
+            "block": "",
+            "html_content": "",
+            "html_content_desc": "_TF_HTML_CONTENT_DESC",
+            "fa_content": "https://www.facebook.com|fab fa-facebook|dark|_blank|學校粉專\r\nhttps://www.youtube.com|fab fa-youtube|dark|_blank|學校頻道\r\n/modules/tadnews/rss.php|fa-square-rss|dark|_self|RSS文摘",
+            "fa_content_desc": "_TF_FA_CONTENT_DESC",
+            "menu_content": "",
+            "menu_content_desc": "_TF_MENU_CONTENT_DESC"
+        },
+        {
+            "name": "top_center",
+            "text": [
+                "_TF_TOP_CENTER",
+                "_TF_CONTENT"
+            ],
+            "desc": [
+                "_TF_TOP_CENTER",
+                "_TF_CONTENT_DESC"
+            ],
+            "type": "custom_zone",
+            "default": [],
+            "block": "",
+            "html_content": "",
+            "html_content_desc": "_TF_HTML_CONTENT_DESC",
+            "fa_content": "",
+            "fa_content_desc": "_TF_FA_CONTENT_DESC",
+            "menu_content": "",
+            "menu_content_desc": "_TF_MENU_CONTENT_DESC"
+        },
+        {
+            "name": "top_right",
+            "text": [
+                "_TF_TOP_RIGHT",
+                "_TF_CONTENT"
+            ],
+            "desc": [
+                "_TF_TOP_RIGHT",
+                "_TF_CONTENT_DESC"
+            ],
+            "type": "custom_zone",
+            "default": [
+                "navbar"
+            ],
+            "block": "",
+            "html_content": "",
+            "html_content_desc": "_TF_HTML_CONTENT_DESC",
+            "fa_content": "",
+            "fa_content_desc": "_TF_FA_CONTENT_DESC",
+            "menu_content": "",
+            "menu_content_desc": "_TF_MENU_CONTENT_DESC"
+        }
+    ]
+}

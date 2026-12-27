@@ -1,0 +1,190 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "logo_enable",
+            "text": "_TF_ENABLE",
+            "desc": "_TF_ENABLE_DESC",
+            "type": "yesno",
+            "default": "1"
+        },
+        {
+            "name": "logo_display_type",
+            "text": "_TF_DISPLAY_TYPE",
+            "desc": "_TF_DISPLAY_TYPE_DESC",
+            "type": "selectpicker",
+            "options": {
+                "not_full": "_TF_DISPLAY_TYPE_NOT_FULL",
+                "bg_full": "_TF_DISPLAY_TYPE_BG_FULL",
+                "all_full": "_TF_DISPLAY_TYPE_ALL_FULL"
+            },
+            "images": {
+                "not_full": "{XOOPS_URL}/modules/tad_themes/images/dt_not_full.png",
+                "bg_full": "{XOOPS_URL}/modules/tad_themes/images/dt_bg_full.png",
+                "all_full": "{XOOPS_URL}/modules/tad_themes/images/dt_all_full.png"
+            },
+            "default": "not_full"
+        },
+        {
+            "name": "logo_content_bgcolor",
+            "text": "_TF_CONTENT_BGCOLOR",
+            "desc": "_TF_CONTENT_BGCOLOR_DESC",
+            "type": "color",
+            "contrast": "",
+            "default": "transparent"
+        },
+        {
+            "name": "logo_side_bgcolor",
+            "text": "_TF_SIDE_BGCOLOR",
+            "desc": "_TF_SIDE_BGCOLOR_DESC",
+            "type": "color",
+            "contrast": "",
+            "default": "transparent"
+        },
+        {
+            "name": "logo_shadow",
+            "text": "_TF_SHADOW",
+            "desc": "_TF_SHADOW_DESC",
+            "type": "checkbox",
+            "options": {
+                "t": "_TF_TOP",
+                "b": "_TF_BOTTOM",
+                "l": "_TF_LEFT",
+                "r": "_TF_RIGHT"
+            },
+            "default": []
+        },
+        {
+            "name": "logo_padding",
+            "text": "_TF_PADDING_MARGIN",
+            "desc": "_TF_PADDING_MARGIN_DESC",
+            "type": "padding_margin",
+            "default": "10px",
+            "mt": "0px",
+            "mb": "0px"
+        },
+        {
+            "name": "logo_zindex",
+            "text": "_TF_ZINDEX",
+            "desc": "_TF_ZINDEX_DESC",
+            "type": "text",
+            "default": "7"
+        },
+        {
+            "name": "logo_border_radius",
+            "text": "_TF_BORDER_RADIUS",
+            "desc": "_TF_BORDER_RADIUS_DESC",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "name": "logo_style",
+            "text": "_TF_STYLE",
+            "desc": "_TF_STYLE_DESC",
+            "type": "textarea",
+            "default": ""
+        },
+        {
+            "name": "logo_bg",
+            "text": "_TF_LOGO_BG1",
+            "desc": "_TF_LOGO_BG1_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "repeat",
+            "position": "left top",
+            "size": "auto"
+        },
+        {
+            "name": "logo_bg2",
+            "text": "_TF_LOGO_BG2",
+            "desc": "_TF_LOGO_BG2_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "repeat",
+            "position": "left top",
+            "size": "auto"
+        },
+        {
+            "name": "logo_auto",
+            "text": "_TF_LOGO_AUTO",
+            "desc": "_TF_LOGO_AUTO_DESC",
+            "type": "yesno",
+            "default": "0"
+        },
+        {
+            "name": "logo_path",
+            "text": "_TF_LOGO_PATH",
+            "desc": "_TF_LOGO_PATH_DESC",
+            "type": "text",
+            "default": "/uploads/logos/"
+        },
+        {
+            "name": "logo_var",
+            "text": "_TF_LOGO_VAR",
+            "desc": "_TF_LOGO_VAR_DESC",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "name": "logo_ext",
+            "text": "_TF_LOGO_EXT",
+            "desc": "_TF_LOGO_EXT_DESC",
+            "type": "text",
+            "default": "png"
+        },
+        {
+            "name": "logo_align",
+            "text": "_TF_LOGO_ALIGN",
+            "desc": "_TF_LOGO_ALIGN_DESC",
+            "type": "radio",
+            "options": {
+                "": "_TF_NONE",
+                "justify-content-start": "_TF_LOGO_ALIGN_L",
+                "justify-content-center": "_TF_LOGO_ALIGN_C",
+                "justify-content-end": "_TF_LOGO_ALIGN_R"
+            },
+            "default": ""
+        },
+        {
+            "name": "logo_full",
+            "text": "_TF_LOGO_FULL",
+            "desc": "_TF_LOGO_FULL_DESC",
+            "type": "yesno",
+            "default": "0"
+        },
+        {
+            "name": "logo_text",
+            "text": "_TF_LOGO_TEXT",
+            "desc": "_TF_LOGO_TEXT_DESC",
+            "type": "yesno",
+            "default": "0"
+        },
+        {
+            "name": "logo_cols",
+            "text": "_TF_LOGO_COLS",
+            "desc": "_TF_LOGO_COLS_DESC",
+            "type": "text",
+            "default": "3-9"
+        },
+        {
+            "name": "logo_right_zone",
+            "text": "_TF_LOGO_RIGHT",
+            "desc": "_TF_LOGO_RIGHT_DESC",
+            "type": "custom_zone",
+            "default": [
+                "html",
+                "google_translate",
+                "login"
+            ],
+            "block": "",
+            "html_content": "<span class=\"ci\">\r\n<i class=\"fa fa-phone\"></i> (06)2130669#233\r\n</span>\r\n<span class=\"ci\">\r\n<i class=\"fa fa-fax\"></i> (06)-2130668\r\n</span>\r\n<span class=\"ci\">\r\n<i class=\"fa fa-envelope\"></i> service@tn.edu.tw\r\n</span>\r\n\r\n<link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700\" rel=\"stylesheet\" type=\"text/css\">\r\n\r\n<style>\r\n.ci {\r\n    font-size: 0.8rem;\r\n    font-family: \"open sans\", arial, sans-serif;\r\n    font-weight: 300;\r\n    margin: 10px 1rem;\r\n}\r\n\r\n.ci .fa {\r\n    color: #6091ba;\r\n    margin-right: 8px;\r\n    font-size: 1.1rem;\r\n    position: relative;\r\n    top: 1px;\r\n}\r\n</style>",
+            "html_content_desc": "_TF_HTML_CONTENT_DESC",
+            "fa_content": "",
+            "fa_content_desc": "_TF_FA_CONTENT_DESC",
+            "menu_content": "",
+            "menu_content_desc": "_TF_MENU_CONTENT_DESC"
+        }
+    ]
+}

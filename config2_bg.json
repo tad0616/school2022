@@ -1,0 +1,27 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "bg_bg2",
+            "text": "_TF_BG_BG2",
+            "desc": "_TF_BG_BG2_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "no-repeat",
+            "position": "left top",
+            "size": "contain"
+        },
+        {
+            "name": "bg_bg3",
+            "text": "_TF_BG_BG3",
+            "desc": "_TF_BG_BG3_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "no-repeat",
+            "position": "left top",
+            "size": "auto"
+        }
+    ]
+}

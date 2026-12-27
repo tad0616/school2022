@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "show_var",
+            "text": "_TF_SHOW_VAR",
+            "desc": "_TF_SHOW_VAR_DESC",
+            "type": "yesno",
+            "default": "0"
+        },
+        {
+            "name": "my_code",
+            "text": "_TF_MY_CODE",
+            "desc": "_TF_MY_CODE_DESC",
+            "type": "textarea",
+            "default": "<link href=\"https://fonts.googleapis.com/css?family=Noto+Sans+TC|Noto+Serif+TC&display=swap\" rel=\"stylesheet\" media=\"all\">"
+        },
+        {
+            "name": "og_image",
+            "text": "_TF_OG_FILE",
+            "desc": "_TF_OG_FILE_DESC",
+            "type": "file",
+            "default": ""
+        },
+        {
+            "name": "pin_zone",
+            "text": "_TF_PIN",
+            "desc": "_TF_PIN_DESC",
+            "type": "select",
+            "options": {
+                "": "_TF_NONE",
+                "top": "_TF_TOP_ZONE",
+                "logo": "_TF_LOGO_ZONE",
+                "nav": "_TF_NAV_ZONE",
+                "slide": "_TF_SLIDE_ZONE",
+                "middle": "_TF_MIDDEL_ZONE"
+            },
+            "default": "top"
+        },
+        {
+            "name": "back_to_top",
+            "text": "_TF_BACK_TO_TOP",
+            "desc": "_TF_BACK_TO_TOP_DESC",
+            "type": "color",
+            "contrast": "back_to_top_txt",
+            "default": ""
+        },
+        {
+            "name": "back_to_top_txt",
+            "text": "_TF_BACK_TO_TOP_TXT",
+            "desc": "_TF_BACK_TO_TOP_TXT_DESC",
+            "type": "color",
+            "contrast": "back_to_top",
+            "default": ""
+        }
+    ]
+}

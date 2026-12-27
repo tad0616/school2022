@@ -1,0 +1,179 @@
+{
+    "schema_version": 1,
+    "fields": [
+        {
+            "name": "hero_enable",
+            "text": "_TF_HERO_ENABLE",
+            "desc": "_TF_HERO_ENABLE_DESC",
+            "type": "yesno",
+            "default": "0"
+        },
+        {
+            "name": "hero_layout",
+            "text": "_TF_HERO_LAYOUT",
+            "desc": "_TF_HERO_LAYOUT_DESC",
+            "type": "radio",
+            "options": {
+                "stack": "_TF_HERO_LAYOUT_STACK",
+                "split": "_TF_HERO_LAYOUT_SPLIT",
+                "text": "_TF_HERO_LAYOUT_TEXT",
+                "image": "_TF_HERO_LAYOUT_IMAGE"
+            },
+            "default": "stack"
+        },
+        {
+            "name": "hero_eyebrow",
+            "text": "_TF_HERO_EYEBROW",
+            "desc": "_TF_HERO_EYEBROW_DESC",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "name": "hero_title",
+            "text": "_TF_HERO_TITLE",
+            "desc": "_TF_HERO_TITLE_DESC",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "name": "hero_subtitle",
+            "text": "_TF_HERO_SUBTITLE",
+            "desc": "_TF_HERO_SUBTITLE_DESC",
+            "type": "text",
+            "default": ""
+        },
+        {
+            "name": "hero_title_color",
+            "text": "_TF_HERO_TITLE_COLOR",
+            "desc": "_TF_HERO_TITLE_COLOR_DESC",
+            "type": "color",
+            "contrast": "hero_bg_color",
+            "default": "#1f2937"
+        },
+        {
+            "name": "hero_accent_color",
+            "text": "_TF_HERO_ACCENT_COLOR",
+            "desc": "_TF_HERO_ACCENT_COLOR_DESC",
+            "type": "color",
+            "contrast": "hero_bg_color",
+            "default": "#991b1b"
+        },
+        {
+            "name": "hero_title_size",
+            "text": "_TF_HERO_TITLE_SIZE",
+            "desc": "_TF_HERO_TITLE_SIZE_DESC",
+            "type": "select",
+            "options": {
+                "2.2rem": "2.2rem",
+                "2.7rem": "2.7rem",
+                "3.2rem": "3.2rem"
+            },
+            "default": "2.7rem"
+        },
+        {
+            "name": "hero_title_font",
+            "text": "_TF_HERO_TITLE_FONT",
+            "desc": "_TF_HERO_TITLE_FONT_DESC",
+            "type": "radio",
+            "options": {
+                "sans": "_TF_HERO_FONT_SANS",
+                "serif": "_TF_HERO_FONT_SERIF",
+                "hand": "_TF_HERO_FONT_HAND"
+            },
+            "default": "sans"
+        },
+        {
+            "name": "hero_bg_color",
+            "text": "_TF_HERO_BG_COLOR",
+            "desc": "_TF_HERO_BG_COLOR_DESC",
+            "type": "color",
+            "contrast": "",
+            "default": "transparent"
+        },
+        {
+            "name": "hero_bg_img",
+            "text": "_TF_HERO_BG_IMG",
+            "desc": "_TF_HERO_BG_IMG_DESC",
+            "type": "bg_file",
+            "default": "",
+            "options_preset": "bg_file",
+            "repeat": "no-repeat",
+            "position": "center center",
+            "size": "cover"
+        },
+        {
+            "name": "hero_img_source",
+            "text": "_TF_HERO_IMG_SOURCE",
+            "desc": "_TF_HERO_IMG_SOURCE_DESC",
+            "type": "radio",
+            "options": {
+                "none": "_TF_HERO_IMG_NONE",
+                "upload": "_TF_HERO_IMG_UPLOAD",
+                "slide": "_TF_HERO_IMG_SLIDE"
+            },
+            "default": "slide"
+        },
+        {
+            "name": "hero_img",
+            "text": "_TF_HERO_IMG",
+            "desc": "_TF_HERO_IMG_DESC",
+            "type": "file",
+            "default": ""
+        },
+        {
+            "name": "hero_img_alt",
+            "text": "_TF_HERO_IMG_ALT",
+            "desc": "_TF_HERO_IMG_ALT_DESC",
+            "type": "text",
+            "default": "_TF_HERO_IMG_ALT_DEFAULT"
+        },
+        {
+            "name": "hero_img_width",
+            "text": "_TF_HERO_IMG_WIDTH",
+            "desc": "_TF_HERO_IMG_WIDTH_DESC",
+            "type": "select",
+            "options": {
+                "900px": "900px",
+                "1150px": "1150px",
+                "100%": "_TF_HERO_IMG_WIDTH_FULL"
+            },
+            "default": "1150px"
+        },
+        {
+            "name": "hero_img_radius",
+            "text": "_TF_HERO_IMG_RADIUS",
+            "desc": "_TF_HERO_IMG_RADIUS_DESC",
+            "type": "select",
+            "options": {
+                "0px": "0px",
+                "8px": "8px",
+                "16px": "16px",
+                "24px": "24px"
+            },
+            "default": "16px"
+        },
+        {
+            "name": "hero_img_shadow",
+            "text": "_TF_HERO_IMG_SHADOW",
+            "desc": "_TF_HERO_IMG_SHADOW_DESC",
+            "type": "yesno",
+            "default": "1"
+        },
+        {
+            "name": "hero_padding",
+            "text": "_TF_HERO_PADDING",
+            "desc": "_TF_HERO_PADDING_DESC",
+            "type": "padding_margin",
+            "default": "2rem 0px",
+            "mt": "0px",
+            "mb": "0px"
+        },
+        {
+            "name": "hero_hide_slide",
+            "text": "_TF_HERO_HIDE_SLIDE",
+            "desc": "_TF_HERO_HIDE_SLIDE_DESC",
+            "type": "yesno",
+            "default": "1"
+        }
+    ]
+}

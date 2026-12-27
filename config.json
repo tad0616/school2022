@@ -1,0 +1,480 @@
+{
+    "schema_version": 1,
+    "theme_change": 0,
+    "theme_kind": "bootstrap5",
+    "theme_kind_arr": "bootstrap5",
+    "menu_var_kind": "my_menu",
+    "theme_color": "bootstrap5",
+    "theme_set_allowed": 1,
+    "config_tabs": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "6": 1
+    },
+    "config_enable": {
+        "theme_type": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "theme_type_5"
+        },
+        "theme_width": {
+            "enable": "0",
+            "min": "",
+            "max": "",
+            "require": "1",
+            "default": "12"
+        },
+        "base_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#ffffff"
+        },
+        "lb_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "transparent"
+        },
+        "cb_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "transparent"
+        },
+        "rb_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "transparent"
+        },
+        "lb_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "auto"
+        },
+        "cb_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "7"
+        },
+        "rb_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "auto"
+        },
+        "clb_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "50%"
+        },
+        "crb_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "50%"
+        },
+        "margin_top": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "30"
+        },
+        "font_size": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "1rem"
+        },
+        "margin_bottom": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "60"
+        },
+        "font_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#202020"
+        },
+        "link_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#005ca8"
+        },
+        "hover_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#a40019"
+        },
+        "bg_img": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        },
+        "bg_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#ffffff"
+        },
+        "bg_repeat": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "repeat"
+        },
+        "bg_size": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "",
+            "default": ""
+        },
+        "bg_attachment": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "scroll"
+        },
+        "bg_position": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "left top"
+        },
+        "slide_width": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "1"
+        },
+        "slide_height": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        },
+        "use_slide": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "1"
+        },
+        "logo_img": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "logo_101_3_vjN.png"
+        },
+        "logo_position": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "page"
+        },
+        "logo_top": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "logo_right": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "logo_bottom": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "logo_left": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "logo_center": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "bt_text_size": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "1.1rem"
+        },
+        "bt_text_padding": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "9"
+        },
+        "bt_text": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#ffffff"
+        },
+        "bt_bg_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#98e0e2"
+        },
+        "bt_radius": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "0"
+        },
+        "block_config": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "right"
+        },
+        "bt_bg_img": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        },
+        "bt_bg_repeat": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "1"
+        },
+        "block_style": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "position: relative;\r\nbackground: #f5f5f5;\r\noverflow: hidden;\r\nmargin: 15px 0px 15px;\r\nborder-radius: 4px;",
+            "positions": {
+                "footerLeftBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerCenterBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerRightBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                }
+            }
+        },
+        "block_title_style": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "border-bottom: 2px solid #7cb6b7;\r\npadding: 8px 15px;\r\ntext-shadow: 0px 1px #0d4e5c, 1px 0px #0d4e5c, -1px 0px #0d4e5c, 0px -1px #0d4e5c, -1px -1px #0d4e5c, 1px 1px #0d4e5c, 1px -1px #0d4e5c, -1px 1px #0d4e5c;",
+            "positions": {
+                "footerLeftBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerCenterBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerRightBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                }
+            }
+        },
+        "block_content_style": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "padding: 15px;",
+            "positions": {
+                "footerLeftBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerCenterBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                },
+                "footerRightBlock": {
+                    "enable": "1",
+                    "min": "",
+                    "max": "",
+                    "require": "0",
+                    "default": ""
+                }
+            }
+        },
+        "navbar_pos": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "not-use"
+        },
+        "navbar_bg_top": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#f3f3f3"
+        },
+        "navbar_bg_bottom": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#f3f3f3"
+        },
+        "navbar_hover": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#ecfdffaa"
+        },
+        "navbar_img": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        },
+        "navbar_color": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#3b3b3b"
+        },
+        "navbar_color_hover": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": "#3b3b3b"
+        },
+        "navbar_icon": {
+            "enable": "0",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        },
+        "navbar_py": {
+            "enable": "1",
+            "min": "2",
+            "max": "30",
+            "require": "1",
+            "default": "15"
+        },
+        "navbar_px": {
+            "enable": "1",
+            "min": "2",
+            "max": "30",
+            "require": "1",
+            "default": "12"
+        },
+        "navbar_font_size": {
+            "enable": "1",
+            "min": "0.6",
+            "max": "2",
+            "require": "1",
+            "default": "1"
+        },
+        "navlogo_img": {
+            "enable": "1",
+            "min": "",
+            "max": "",
+            "require": "0",
+            "default": ""
+        }
+    }
+}
