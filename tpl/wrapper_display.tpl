@@ -56,7 +56,7 @@
     <{/if}>
 
 
-    <{if $shadow|default:false}>box-shadow: <{$shadow|substr:0:-1}>;<{/if}>
+    <{if $shadow|default:false}>box-shadow: <{$shadow|regex_replace:'/,$/':''}>;<{/if}>
     <{if $style|default:false}><{$style|default:''}><{/if}>
 }
 
